@@ -111,7 +111,3 @@ For support and questions:
 - Check the Help page in the application
 - Contact our support team
 - Review the documentation
-
----
-
-Built with ❤️ using modern web technologies
